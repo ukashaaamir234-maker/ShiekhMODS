@@ -1,0 +1,1243 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShiekhMods - Premium APK Modifications</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Tabler-Icons/1.119.0/tabler-icons.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            color: #2c3e50;
+            line-height: 1.6;
+        }
+
+        /* ===== STICKY NAVIGATION ===== */
+        nav {
+            position: sticky;
+            top: 0;
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            z-index: 1000;
+            padding: 15px 0;
+        }
+
+        .navbar-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: 700;
+            color: #e74c3c;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            letter-spacing: -0.5px;
+        }
+
+        .logo i {
+            font-size: 28px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #34495e;
+            font-weight: 500;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #e74c3c;
+        }
+
+        .auth-buttons {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .btn-signin {
+            background: transparent;
+            border: 1.5px solid #e74c3c;
+            color: #e74c3c;
+            padding: 10px 22px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 14px;
+            transition: all 0.3s;
+        }
+
+        .btn-signin:hover {
+            background: #e74c3c;
+            color: white;
+        }
+
+        .btn-getstarted {
+            background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+            color: white;
+            border: none;
+            padding: 10px 24px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 14px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn-getstarted:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(231, 76, 60, 0.3);
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero {
+            background: linear-gradient(135deg, #1a252f 0%, #2c3e50 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+
+        .hero-subtitle {
+            font-size: 20px;
+            margin-bottom: 40px;
+            opacity: 0.95;
+            color: #ecf0f1;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: #e74c3c;
+            color: white;
+            border: none;
+            padding: 14px 36px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 15px;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-primary:hover {
+            background: #c0392b;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(231, 76, 60, 0.3);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+            padding: 12px 34px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 15px;
+            transition: all 0.3s;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: #2c3e50;
+        }
+
+        /* ===== FEATURES SECTION ===== */
+        .features {
+            padding: 80px 20px;
+            background: #f8f9fa;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 50px;
+            color: #2c3e50;
+            font-weight: 700;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+        }
+
+        .feature-icon {
+            font-size: 40px;
+            color: #e74c3c;
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .feature-card h3 {
+            font-size: 18px;
+            margin-bottom: 12px;
+            color: #2c3e50;
+        }
+
+        .feature-card p {
+            color: #7f8c8d;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        /* ===== MODS CATALOG ===== */
+        .mods-section {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .mods-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .mod-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+            transition: all 0.3s;
+            border: 1px solid #ecf0f1;
+        }
+
+        .mod-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 30px rgba(231, 76, 60, 0.15);
+            border-color: #e74c3c;
+        }
+
+        .mod-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 50px;
+        }
+
+        .mod-card.instagram .mod-header {
+            background: linear-gradient(135deg, #833AB4, #FD1D1D);
+        }
+
+        .mod-card.whatsapp .mod-header {
+            background: linear-gradient(135deg, #25D366, #0B7537);
+        }
+
+        .mod-card.spotify .mod-header {
+            background: linear-gradient(135deg, #1DB954, #191414);
+        }
+
+        .mod-card.twitter .mod-header {
+            background: linear-gradient(135deg, #1DA1F2, #0a7cba);
+        }
+
+        .mod-card.youtube .mod-header {
+            background: linear-gradient(135deg, #FF0000, #C00000);
+        }
+
+        .mod-card.netflix .mod-header {
+            background: linear-gradient(135deg, #E50914, #221F1F);
+        }
+
+        .mod-info {
+            padding: 20px;
+        }
+
+        .mod-name {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: #2c3e50;
+        }
+
+        .mod-description {
+            font-size: 13px;
+            color: #7f8c8d;
+            margin-bottom: 15px;
+            line-height: 1.6;
+            height: 40px;
+            overflow: hidden;
+        }
+
+        .mod-features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 15px;
+        }
+
+        .badge {
+            background: #ecf0f1;
+            color: #2c3e50;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .badge.premium {
+            background: #ffe5e5;
+            color: #c0392b;
+        }
+
+        .mod-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 15px;
+            border-top: 1px solid #ecf0f1;
+        }
+
+        .price {
+            font-size: 20px;
+            font-weight: 700;
+            color: #e74c3c;
+        }
+
+        .btn-small {
+            background: #e74c3c;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+            transition: all 0.2s;
+        }
+
+        .btn-small:hover {
+            background: #c0392b;
+        }
+
+        /* ===== AFFILIATE SECTION ===== */
+        .affiliate-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 20px;
+            margin-top: 40px;
+        }
+
+        .affiliate-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .affiliate-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .affiliate-text h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .affiliate-text p {
+            font-size: 15px;
+            margin-bottom: 15px;
+            opacity: 0.95;
+            line-height: 1.8;
+        }
+
+        .affiliate-benefits {
+            list-style: none;
+            margin-top: 25px;
+        }
+
+        .affiliate-benefits li {
+            padding: 10px 0;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 14px;
+        }
+
+        .affiliate-benefits i {
+            color: #2ecc71;
+            font-size: 18px;
+        }
+
+        .affiliate-stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .stat-box {
+            background: rgba(255,255,255,0.15);
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+        }
+
+        .stat-number {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .stat-label {
+            font-size: 13px;
+            opacity: 0.9;
+        }
+
+        /* ===== PRICING SECTION ===== */
+        .pricing-section {
+            padding: 80px 20px;
+            background: white;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .pricing-card {
+            background: white;
+            border: 2px solid #ecf0f1;
+            border-radius: 10px;
+            padding: 40px 30px;
+            text-align: center;
+            position: relative;
+            transition: all 0.3s;
+        }
+
+        .pricing-card.featured {
+            border-color: #e74c3c;
+            transform: scale(1.05);
+            box-shadow: 0 10px 40px rgba(231, 76, 60, 0.2);
+        }
+
+        .badge-featured {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #e74c3c;
+            color: white;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .pricing-card h3 {
+            font-size: 22px;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+
+        .pricing-description {
+            color: #7f8c8d;
+            font-size: 13px;
+            margin-bottom: 20px;
+        }
+
+        .pricing-amount {
+            font-size: 42px;
+            font-weight: 700;
+            color: #e74c3c;
+            margin: 20px 0;
+        }
+
+        .pricing-amount small {
+            font-size: 16px;
+            color: #7f8c8d;
+        }
+
+        .pricing-features {
+            text-align: left;
+            margin: 30px 0;
+            list-style: none;
+        }
+
+        .pricing-features li {
+            padding: 10px 0;
+            border-bottom: 1px solid #ecf0f1;
+            font-size: 14px;
+            color: #34495e;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .pricing-features i {
+            color: #27ae60;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 50px 20px;
+            margin-top: 80px;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .footer-section h4 {
+            color: white;
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-section a {
+            color: #bdc3c7;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: #e74c3c;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #34495e;
+            margin-top: 40px;
+            padding-top: 20px;
+            text-align: center;
+            color: #95a5a6;
+            font-size: 13px;
+        }
+
+        /* ===== MODAL STYLES ===== */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: white;
+            border-radius: 10px;
+            padding: 40px;
+            max-width: 500px;
+            width: 90%;
+            position: relative;
+            animation: slideIn 0.3s ease;
+        }
+
+        @keyframes slideIn {
+            from {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: none;
+            border: none;
+            font-size: 24px;
+            color: #7f8c8d;
+            cursor: pointer;
+        }
+
+        .modal-close:hover {
+            color: #2c3e50;
+        }
+
+        .modal h2 {
+            margin-bottom: 20px;
+            color: #2c3e50;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #2c3e50;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #bdc3c7;
+            border-radius: 6px;
+            font-size: 14px;
+            font-family: inherit;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #e74c3c;
+            box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.1);
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .nav-links {
+                gap: 15px;
+                font-size: 12px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .hero-subtitle {
+                font-size: 16px;
+            }
+
+            .affiliate-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .pricing-card.featured {
+                transform: scale(1);
+            }
+
+            .modal-content {
+                padding: 30px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .navbar-container {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                gap: 10px;
+                justify-content: center;
+            }
+
+            .auth-buttons {
+                width: 100%;
+                gap: 8px;
+            }
+
+            .btn-signin, .btn-getstarted {
+                flex: 1;
+                padding: 10px 12px;
+                font-size: 12px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .hero-buttons button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- STICKY NAVIGATION -->
+    <nav>
+        <div class="navbar-container">
+            <a href="#" class="logo">
+                <i class="ti ti-download"></i>
+                ShiekhMods
+            </a>
+            <ul class="nav-links">
+                <li><a href="#mods">Browse Mods</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#affiliate">Affiliate</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="auth-buttons">
+                <button class="btn-signin" onclick="openSignIn()">Sign In</button>
+                <button class="btn-getstarted" onclick="openGetStarted()">Get Started</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Premium APK Modifications</h1>
+            <p class="hero-subtitle">Unlock hidden features and enhanced experiences with our curated collection of premium app modifications</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="scrollToMods()">
+                    <i class="ti ti-search"></i>
+                    Explore Mods
+                </button>
+                <button class="btn-secondary" onclick="openAffiliateModal()">Join Affiliate Program</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features">
+        <h2 class="section-title">Why Choose ShiekhMods?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="ti ti-shield-check"></i>
+                </div>
+                <h3>100% Safe & Secure</h3>
+                <p>All mods are thoroughly tested and scanned for malware. Your device security is our priority.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="ti ti-bolt"></i>
+                </div>
+                <h3>Regular Updates</h3>
+                <p>Get timely updates for every mod to ensure compatibility with the latest app versions.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="ti ti-headphones"></i>
+                </div>
+                <h3>24/7 Support</h3>
+                <p>Our dedicated support team is always ready to help you with any issues or questions.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="ti ti-lock"></i>
+                </div>
+                <h3>Privacy Protected</h3>
+                <p>Your personal data is encrypted and never shared with third parties. Complete privacy guaranteed.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="ti ti-star"></i>
+                </div>
+                <h3>Premium Quality</h3>
+                <p>Hand-picked modifications with incredible features you won't find anywhere else.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="ti ti-zap"></i>
+                </div>
+                <h3>Lightning Fast</h3>
+                <p>Download and install mods in seconds with our optimized delivery network.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODS CATALOG -->
+    <section class="mods-section" id="mods">
+        <h2 class="section-title">Featured Mods</h2>
+        <div class="mods-container">
+            <!-- Instagram Mod -->
+            <div class="mod-card instagram">
+                <div class="mod-header">📷</div>
+                <div class="mod-info">
+                    <p class="mod-name">Instagram Pro</p>
+                    <p class="mod-description">Download photos, hide story viewers, unlimited reels, no ads</p>
+                    <div class="mod-features">
+                        <span class="badge premium">Premium</span>
+                        <span class="badge">4K Download</span>
+                    </div>
+                    <div class="mod-footer">
+                        <span class="price">$4.99</span>
+                        <button class="btn-small" onclick="openGetStarted()">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- WhatsApp Mod -->
+            <div class="mod-card whatsapp">
+                <div class="mod-header">💬</div>
+                <div class="mod-info">
+                    <p class="mod-name">WhatsApp Plus</p>
+                    <p class="mod-description">Custom themes, message scheduler, hide online status</p>
+                    <div class="mod-features">
+                        <span class="badge premium">Premium</span>
+                        <span class="badge">Themes</span>
+                    </div>
+                    <div class="mod-footer">
+                        <span class="price">$2.99</span>
+                        <button class="btn-small" onclick="openGetStarted()">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Spotify Mod -->
+            <div class="mod-card spotify">
+                <div class="mod-header">🎵</div>
+                <div class="mod-info">
+                    <p class="mod-name">Spotify Pro</p>
+                    <p class="mod-description">No ads, unlimited skips, offline download, hi-fi quality</p>
+                    <div class="mod-features">
+                        <span class="badge premium">Premium</span>
+                        <span class="badge">Hi-Fi</span>
+                    </div>
+                    <div class="mod-footer">
+                        <span class="price">$3.99</span>
+                        <button class="btn-small" onclick="openGetStarted()">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Twitter Mod -->
+            <div class="mod-card twitter">
+                <div class="mod-header">𝕏</div>
+                <div class="mod-info">
+                    <p class="mod-name">Twitter Plus</p>
+                    <p class="mod-description">Advanced search, no ads, custom UI, scheduled tweets</p>
+                    <div class="mod-features">
+                        <span class="badge premium">Premium</span>
+                        <span class="badge">UI Themes</span>
+                    </div>
+                    <div class="mod-footer">
+                        <span class="price">$3.49</span>
+                        <button class="btn-small" onclick="openGetStarted()">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- YouTube Mod -->
+            <div class="mod-card youtube">
+                <div class="mod-header">▶️</div>
+                <div class="mod-info">
+                    <p class="mod-name">YouTube Premium</p>
+                    <p class="mod-description">No ads, background play, offline videos, 4K quality</p>
+                    <div class="mod-features">
+                        <span class="badge premium">Premium</span>
+                        <span class="badge">4K</span>
+                    </div>
+                    <div class="mod-footer">
+                        <span class="price">$4.49</span>
+                        <button class="btn-small" onclick="openGetStarted()">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Netflix Mod -->
+            <div class="mod-card netflix">
+                <div class="mod-header">🎬</div>
+                <div class="mod-info">
+                    <p class="mod-name">Netflix Ultimate</p>
+                    <p class="mod-description">All unlocked, 4K streaming, family sharing, offline mode</p>
+                    <div class="mod-features">
+                        <span class="badge premium">Premium</span>
+                        <span class="badge">4K UHD</span>
+                    </div>
+                    <div class="mod-footer">
+                        <span class="price">$5.99</span>
+                        <button class="btn-small" onclick="openGetStarted()">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AFFILIATE PROGRAM -->
+    <section class="affiliate-section" id="affiliate">
+        <div class="affiliate-container">
+            <div class="affiliate-content">
+                <div class="affiliate-text">
+                    <h2>Earn Money with ShiekhMods</h2>
+                    <p>Join our lucrative affiliate program and earn competitive commissions for every successful referral. Turn your audience into a steady income stream.</p>
+                    <p>Whether you're a content creator, blogger, or social media influencer, our program is designed to reward your efforts generously.</p>
+                    <ul class="affiliate-benefits">
+                        <li><i class="ti ti-check"></i> Up to 40% Commission</li>
+                        <li><i class="ti ti-check"></i> Real-time Tracking Dashboard</li>
+                        <li><i class="ti ti-check"></i> Monthly Payouts</li>
+                        <li><i class="ti ti-check"></i> Marketing Materials Provided</li>
+                        <li><i class="ti ti-check"></i> Dedicated Account Manager</li>
+                        <li><i class="ti ti-check"></i> Exclusive Perks & Bonuses</li>
+                    </ul>
+                    <button class="btn-primary" style="margin-top: 25px;" onclick="openAffiliateModal()">
+                        Join Affiliate Program
+                    </button>
+                </div>
+                <div class="affiliate-stats">
+                    <div class="stat-box">
+                        <div class="stat-number">2,500+</div>
+                        <div class="stat-label">Active Affiliates</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">$500K+</div>
+                        <div class="stat-label">Paid Out Monthly</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">40%</div>
+                        <div class="stat-label">Commission Rate</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">Support Team</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING PLANS -->
+    <section class="pricing-section" id="pricing">
+        <h2 class="section-title">Choose Your Plan</h2>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <h3>Starter</h3>
+                <p class="pricing-description">Perfect for trying out premium mods</p>
+                <div class="pricing-amount">$9.99<small>/month</small></div>
+                <ul class="pricing-features">
+                    <li><i class="ti ti-check"></i> Access to 10 mods</li>
+                    <li><i class="ti ti-check"></i> Monthly updates</li>
+                    <li><i class="ti ti-check"></i> Email support</li>
+                    <li><i class="ti ti-check"></i> 1 device</li>
+                    <li><i class="ti ti-x"></i> No affiliate access</li>
+                </ul>
+                <button class="btn-primary" style="width: 100%;" onclick="openGetStarted()">Get Started</button>
+            </div>
+
+            <div class="pricing-card featured">
+                <div class="badge-featured">MOST POPULAR</div>
+                <h3>Pro</h3>
+                <p class="pricing-description">Best for serious mod enthusiasts</p>
+                <div class="pricing-amount">$19.99<small>/month</small></div>
+                <ul class="pricing-features">
+                    <li><i class="ti ti-check"></i> Unlimited mod access</li>
+                    <li><i class="ti ti-check"></i> Weekly updates</li>
+                    <li><i class="ti ti-check"></i> Priority support</li>
+                    <li><i class="ti ti-check"></i> 5 devices</li>
+                    <li><i class="ti ti-check"></i> Affiliate access (20%)</li>
+                </ul>
+                <button class="btn-primary" style="width: 100%; background: #e74c3c;" onclick="openGetStarted()">Get Started</button>
+            </div>
+
+            <div class="pricing-card">
+                <h3>Elite</h3>
+                <p class="pricing-description">Maximum earning potential</p>
+                <div class="pricing-amount">$39.99<small>/month</small></div>
+                <ul class="pricing-features">
+                    <li><i class="ti ti-check"></i> Unlimited everything</li>
+                    <li><i class="ti ti-check"></i> Instant updates</li>
+                    <li><i class="ti ti-check"></i> 24/7 VIP support</li>
+                    <li><i class="ti ti-check"></i> Unlimited devices</li>
+                    <li><i class="ti ti-check"></i> Affiliate access (40%)</li>
+                </ul>
+                <button class="btn-primary" style="width: 100%;" onclick="openGetStarted()">Get Started</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>About ShiekhMods</h4>
+                <p style="color: #bdc3c7; font-size: 13px; line-height: 1.8;">Premium APK modifications platform trusted by thousands worldwide. Quality, security, and innovation combined.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#mods">Browse Mods</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#affiliate">Affiliate Program</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Report Issue</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="#">Discord Community</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">Telegram</a></li>
+                    <li><a href="#">Email Support</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 ShiekhMods. All rights reserved. | Premium APK Modifications Platform</p>
+        </div>
+    </footer>
+
+    <!-- SIGN IN MODAL -->
+    <div class="modal" id="signinModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeSignIn()">×</button>
+            <h2>Sign In to ShiekhMods</h2>
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="your@email.com">
+            </div>
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" placeholder="Enter your password">
+            </div>
+            <button class="btn-primary" style="width: 100%; margin-top: 20px;" onclick="handleSignIn()">Sign In</button>
+            <p style="text-align: center; margin-top: 15px; color: #7f8c8d; font-size: 13px;">
+                Don't have an account? <a href="#" onclick="switchToSignUp()" style="color: #e74c3c; text-decoration: none; font-weight: 600;">Sign Up</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- GET STARTED MODAL -->
+    <div class="modal" id="getstartedModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeGetStarted()">×</button>
+            <h2>Create Your Account</h2>
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Your full name">
+            </div>
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="your@email.com">
+            </div>
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" placeholder="Create a password">
+            </div>
+            <div class="form-group">
+                <label>Select Plan</label>
+                <select style="width: 100%; padding: 12px; border: 1px solid #bdc3c7; border-radius: 6px; font-size: 14px;">
+                    <option>Starter - $9.99/month</option>
+                    <option>Pro - $19.99/month (Most Popular)</option>
+                    <option>Elite - $39.99/month</option>
+                </select>
+            </div>
+            <button class="btn-primary" style="width: 100%; margin-top: 20px;" onclick="handleSignUp()">Create Account</button>
+            <p style="text-align: center; margin-top: 15px; color: #7f8c8d; font-size: 13px;">
+                Already have an account? <a href="#" onclick="switchToSignIn()" style="color: #e74c3c; text-decoration: none; font-weight: 600;">Sign In</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- AFFILIATE MODAL -->
+    <div class="modal" id="affiliateModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeAffiliateModal()">×</button>
+            <h2>Join Affiliate Program</h2>
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Your full name">
+            </div>
+            <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="your@email.com">
+            </div>
+            <div class="form-group">
+                <label>Website / Social Media</label>
+                <input type="text" placeholder="https://yourwebsite.com or @handle">
+            </div>
+            <div class="form-group">
+                <label>How many followers/subscribers do you have?</label>
+                <select style="width: 100%; padding: 12px; border: 1px solid #bdc3c7; border-radius: 6px; font-size: 14px;">
+                    <option>Less than 1,000</option>
+                    <option>1,000 - 10,000</option>
+                    <option>10,000 - 100,000</option>
+                    <option>100,000+</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Tell us about your content</label>
+                <textarea placeholder="What topics do you focus on?" style="min-height: 80px; resize: none;"></textarea>
+            </div>
+            <button class="btn-primary" style="width: 100%; margin-top: 20px;" onclick="handleAffiliateSignUp()">Apply Now</button>
+        </div>
+    </div>
+
+    <script>
+        // Modal Functions
+        function openSignIn() {
+            document.getElementById('signinModal').classList.add('active');
+        }
+
+        function closeSignIn() {
+            document.getElementById('signinModal').classList.remove('active');
+        }
+
+        function openGetStarted() {
+            document.getElementById('getstartedModal').classList.add('active');
+        }
+
+        function closeGetStarted() {
+            document.getElementById('getstartedModal').classList.remove('active');
+        }
+
+        function openAffiliateModal() {
+            document.getElementById('affiliateModal').classList.add('active');
+        }
+
+        function closeAffiliateModal() {
+            document.getElementById('affiliateModal').classList.remove('active');
+        }
+
+        function switchToSignUp() {
+            closeSignIn();
+            openGetStarted();
+        }
+
+        function switchToSignIn() {
+            closeGetStarted();
+            openSignIn();
+        }
+
+        // Form Handlers
+        function handleSignIn() {
+            alert('✅ Sign In successful! Welcome back to ShiekhMods');
+            closeSignIn();
+        }
+
+        function handleSignUp() {
+            alert('🎉 Account created successfully! Check your email for verification.');
+            closeGetStarted();
+        }
+
+        function handleAffiliateSignUp() {
+            alert('🚀 Your affiliate application has been submitted! We\'ll review it and contact you within 24 hours.');
+            closeAffiliateModal();
+        }
+
+        // Smooth scroll to mods
+        function scrollToMods() {
+            document.getElementById('mods').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Close modal when clicking outside
+        window.addEventListener('click', function(event) {
+            const signinModal = document.getElementById('signinModal');
+            const getstartedModal = document.getElementById('getstartedModal');
+            const affiliateModal = document.getElementById('affiliateModal');
+
+            if (event.target === signinModal) {
+                closeSignIn();
+            }
+            if (event.target === getstartedModal) {
+                closeGetStarted();
+            }
+            if (event.target === affiliateModal) {
+                closeAffiliateModal();
+            }
+        });
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth' });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
